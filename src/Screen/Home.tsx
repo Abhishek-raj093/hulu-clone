@@ -8,12 +8,12 @@ import Hero from '../Components/Hero'
 function Home() {
   return (
     <div>
-        <Header/>
+      <Header />
 
-        <Hero/>
-       
-       <GenereMovieList/>
-      
+      <Hero />
+
+      <GenereMovieList />
+
     </div>
   )
 }
