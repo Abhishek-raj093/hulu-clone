@@ -1,4 +1,4 @@
-# Hulu Clone
+# 🎬 Hulu Clone
 
 A responsive Hulu-inspired streaming interface built with React, TypeScript, Vite, and Tailwind CSS. Movie data and artwork are loaded from The Movie Database (TMDB).
 
