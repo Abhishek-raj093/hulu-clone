@@ -1,6 +1,8 @@
 # 🎬 Hulu Clone
 
-A responsive Hulu-inspired streaming interface built with React, TypeScript, Vite, and Tailwind CSS. Movie data and artwork are loaded from The Movie Database (TMDB).
+A responsive Hulu-inspired streaming interface that recreates the look and feel of a modern movie-discovery platform. Built with React, TypeScript, Vite, and Tailwind CSS, the application presents trending titles in a cinematic hero section and organizes additional movies into browsable genre collections.
+
+Movie details, posters, and backdrop artwork are retrieved dynamically from The Movie Database (TMDB). The layout adapts for desktop and mobile devices, with responsive navigation, scrollable movie carousels, hover effects, and a dark, streaming-focused visual theme.
 
 ![Hulu Clone homepage](public/Hero.png)
 
